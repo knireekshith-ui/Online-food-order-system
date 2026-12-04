@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress - Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🍔 FoodExpress</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">🛒 Cart (<span class="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<section class="cart">
+    <h1>🛒 Your Shopping Cart</h1>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-total">
+        <h2>Total Amount: ₹<span id="total">0</span></h2>
+        <button onclick="placeOrder()" class="btn">Place Order 🎉</button>
+        <br><br>
+        <a href="menu.html" class="continue">Continue Shopping</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 FoodExpress | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
